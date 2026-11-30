@@ -747,6 +747,132 @@
         "ソフトバンク": {},
         "楽天モバイル": {}
       }
+    },
+    "pixel10a-128": {
+      "name": "Google Pixel 10a / 128GB",
+      "offers": {
+        "Google Store": {
+          "all": {
+            "buy": 92800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式掲載確認 2026-12-01",
+            "url": "https://store.google.com/jp/magazine/black-friday-deals?hl=ja",
+            "note": "通常価格。2026年12月3日午前6時59分までの期間限定値引きは反映しない。 SIMフリー・下取り・ポイント還元・追加保証なし。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "pixel11-256": {
+      "name": "Google Pixel 11 / 256GB",
+      "offers": {
+        "Google Store": {
+          "all": {
+            "buy": 136800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式掲載確認 2026-12-01",
+            "url": "https://store.google.com/jp/config/pixel_11?hl=ja",
+            "note": "公式購入画面の掲載額。 SIMフリー・下取り・ポイント還元・追加保証なし。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "pixel11-512": {
+      "name": "Google Pixel 11 / 512GB",
+      "offers": {
+        "Google Store": {
+          "all": {
+            "buy": 156800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式掲載確認 2026-12-01",
+            "url": "https://store.google.com/jp/config/pixel_11?hl=ja",
+            "note": "公式購入画面の掲載額。 SIMフリー・下取り・ポイント還元・追加保証なし。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "pixel11pro-256": {
+      "name": "Google Pixel 11 Pro / 256GB",
+      "offers": {
+        "Google Store": {
+          "all": {
+            "buy": 174800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式掲載確認 2026-12-01",
+            "url": "https://store.google.com/jp/config/pixel_11_pro?hl=ja",
+            "note": "公式購入画面の掲載額。 SIMフリー・下取り・ポイント還元・追加保証なし。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "pixel11pro-512": {
+      "name": "Google Pixel 11 Pro / 512GB",
+      "offers": {
+        "Google Store": {
+          "all": {
+            "buy": 194800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式掲載確認 2026-12-01",
+            "url": "https://store.google.com/jp/config/pixel_11_pro?hl=ja",
+            "note": "公式購入画面の掲載額。 SIMフリー・下取り・ポイント還元・追加保証なし。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "pixel11pro-1tb": {
+      "name": "Google Pixel 11 Pro / 1TB",
+      "offers": {
+        "Google Store": {
+          "all": {
+            "buy": 234800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式掲載確認 2026-12-01",
+            "url": "https://store.google.com/jp/config/pixel_11_pro?hl=ja",
+            "note": "公式購入画面の掲載額。 SIMフリー・下取り・ポイント還元・追加保証なし。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
     }
   },
   "sources": {
@@ -754,6 +880,7 @@
     "ドコモ": "https://www.docomo.ne.jp/iphone/",
     "au": "https://www.au.com/iphone/",
     "ソフトバンク": "https://www.softbank.jp/iphone/price-comparison/",
-    "楽天モバイル": "https://network.mobile.rakuten.co.jp/product/iphone/"
+    "楽天モバイル": "https://network.mobile.rakuten.co.jp/product/iphone/",
+    "Google Store": "https://store.google.com/jp/"
   }
 }
