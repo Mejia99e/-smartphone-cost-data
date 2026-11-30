@@ -873,6 +873,90 @@
         "ソフトバンク": {},
         "楽天モバイル": {}
       }
+    },
+    "air-1tb": {
+      "name": "iPhone Air / 1TB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 294800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式検索掲載確認 2026-12-01",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-air/6.5%E3%82%A4%E3%83%B3%E3%83%81%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4-1tb-%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF-sim%E3%83%95%E3%83%AA%E3%83%BC",
+            "note": "Apple公式検索掲載のSIMフリー参考額。下取り・ポイントなし。注文画面の最終価格・在庫は別途確認。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "duo-512": {
+      "name": "iPhone Duo / 512GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 399800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式検索掲載確認 2026-12-01",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-duo",
+            "note": "Apple公式検索掲載のSIMフリー参考額。下取り・ポイントなし。注文画面の最終価格・在庫は別途確認。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "duo-1tb": {
+      "name": "iPhone Duo / 1TB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 469800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式検索掲載確認 2026-12-01",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-duo",
+            "note": "Apple公式検索掲載のSIMフリー参考額。下取り・ポイントなし。注文画面の最終価格・在庫は別途確認。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "duo-2tb": {
+      "name": "iPhone Duo / 2TB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 574800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式検索掲載確認 2026-12-01",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-duo",
+            "note": "Apple公式検索掲載のSIMフリー参考額。下取り・ポイントなし。注文画面の最終価格・在庫は別途確認。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
     }
   },
   "sources": {
