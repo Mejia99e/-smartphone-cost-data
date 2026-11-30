@@ -1,0 +1,759 @@
+{
+  "schema": 1,
+  "reviewed": "2026-11-25",
+  "models": {
+    "17-256": {
+      "name": "iPhone 17 / 256GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 159800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-17",
+            "note": "SIMフリー。下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {
+          "change": {
+            "buy": 199793,
+            "ret": 111881,
+            "fee": 22000,
+            "date": "端末価格 2026-11-17",
+            "url": "https://www.docomo.ne.jp/iphone/",
+            "note": "機種変更・個別割引なし。利用料免除条件あり。",
+            "month": 23,
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/"
+          }
+        },
+        "au": {
+          "change": {
+            "buy": 186800,
+            "ret": 82800,
+            "fee": 22000,
+            "date": "2026-10-01",
+            "url": "https://www.au.com/pr/apple-link/otoku_iphone_17/",
+            "note": "機種変更。回線契約が必要。買替特典適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 147200,
+            "ret": 47,
+            "fee": 22000,
+            "date": "2026-10-01",
+            "url": "https://www.au.com/pr/apple-link/otoku_iphone_17/",
+            "note": "オンラインショップお得割39,600円適用例。回線契約が必要。買替特典適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 186800,
+            "ret": 39647,
+            "fee": 22000,
+            "date": "2026-10-01",
+            "url": "https://www.au.com/pr/apple-link/otoku_iphone_17/",
+            "note": "新規契約例。回線契約が必要。買替特典適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "ソフトバンク": {
+          "change": {
+            "buy": 199440,
+            "ret": 106800,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 199440,
+            "ret": 33024,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 199440,
+            "ret": 33000,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {
+          "change": {
+            "buy": 176800,
+            "ret": 88392,
+            "fee": 3300,
+            "date": "閲覧 2026-11-25",
+            "url": "https://network.mobile.rakuten.co.jp/product/iphone/iphone-17/",
+            "note": "機種変更・通常48回払いの例。楽天カードが必要。25カ月目返却、ポイント還元なし。",
+            "month": 25,
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          }
+        }
+      }
+    },
+    "17-512": {
+      "name": "iPhone 17 / 512GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 194800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-17",
+            "note": "SIMフリー。下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {
+          "change": {
+            "buy": 241200,
+            "ret": 143520,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 241200,
+            "ret": 52920,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 241200,
+            "ret": 51840,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {}
+      }
+    },
+    "17e-256": {
+      "name": "iPhone 17e / 256GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 124800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-17e",
+            "note": "SIMフリー。下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {
+          "change": {
+            "buy": 158345,
+            "ret": 98153,
+            "fee": 22000,
+            "date": "端末価格 2026-11-17",
+            "url": "https://www.docomo.ne.jp/iphone/",
+            "note": "機種変更・個別割引なし。利用料免除条件あり。",
+            "month": 23,
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/"
+          }
+        },
+        "au": {},
+        "ソフトバンク": {
+          "change": {
+            "buy": 149904,
+            "ret": null,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "公式表の分割額と合計額に差があるため返却額は未登録。販売ページで確認してください。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 149904,
+            "ret": 33024,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 149904,
+            "ret": 33000,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {}
+      }
+    },
+    "17e-512": {
+      "name": "iPhone 17e / 512GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 159800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-17e",
+            "note": "SIMフリー。下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {
+          "change": {
+            "buy": 199440,
+            "ret": 109680,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 199440,
+            "ret": 52920,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 199440,
+            "ret": 71760,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "年齢限定割引・オンラインショップ割なし。48回払いの例。買替え応援割の条件を満たす場合のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {}
+      }
+    },
+    "18pro-256": {
+      "name": "iPhone 18 Pro / 256GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 219800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
+            "note": "SIMフリー・下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {
+          "change": {
+            "buy": 263230,
+            "ret": 144430,
+            "fee": 22000,
+            "date": "端末価格 2026-11-24／利用料 閲覧 11-25",
+            "url": "https://www.docomo.ne.jp/iphone/",
+            "note": "機種変更・個別割引なし。残価を除いた23回分。利用料免除条件あり。",
+            "month": 23,
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/"
+          }
+        },
+        "au": {
+          "change": {
+            "buy": 268800,
+            "ret": 134400,
+            "fee": 22000,
+            "date": "掲載 2026-10-01（閲覧 11-25）",
+            "url": "https://www.au.com/pr/apple-link/otoku/",
+            "note": "回線契約が必要。利用料免除はau買替特典の条件を満たす場合のみ。ポイント・残高還元なし。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 224800,
+            "ret": 22900,
+            "fee": 22000,
+            "date": "掲載 2026-10-01（閲覧 11-25）",
+            "url": "https://www.au.com/pr/apple-link/otoku/",
+            "note": "回線契約が必要。利用料免除はau買替特典の条件を満たす場合のみ。ポイント・残高還元なし。オンラインショップお得割44,000円適用例。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "ソフトバンク": {
+          "change": {
+            "buy": 268560,
+            "ret": 150960,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 268560,
+            "ret": 56760,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 268560,
+            "ret": 74400,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {
+          "change": {
+            "buy": 255900,
+            "ret": 127944,
+            "fee": 3300,
+            "date": "閲覧 2026-11-25",
+            "url": "https://network.mobile.rakuten.co.jp/product/iphone/iphone-18-pro/",
+            "note": "製品のみ購入・機種変更の通常価格。ポイント還元なし。楽天カード48回払い・25カ月目返却。",
+            "month": 25,
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          }
+        }
+      }
+    },
+    "18pro-512": {
+      "name": "iPhone 18 Pro / 512GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 254800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
+            "note": "SIMフリー・下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {
+          "change": {
+            "buy": 315360,
+            "ret": 169200,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 315360,
+            "ret": 80760,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 315360,
+            "ret": 92400,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {
+          "change": {
+            "buy": 307600,
+            "ret": null,
+            "fee": null,
+            "date": "価格比較表掲載値（閲覧 2026-11-25）",
+            "url": "https://network.mobile.rakuten.co.jp/product/iphone/fee/?l-id=product_iphone_iphone_fee",
+            "note": "製品のみ購入・機種変更の通常価格。ポイント還元なし。返却までの支払額は未確認。",
+            "month": null,
+            "feeurl": null
+          }
+        }
+      }
+    },
+    "18promax-256": {
+      "name": "iPhone 18 Pro Max / 256GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 239800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
+            "note": "SIMフリー・下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {
+          "change": {
+            "buy": 291500,
+            "ret": 159500,
+            "fee": 22000,
+            "date": "端末価格 2026-11-24／利用料 閲覧 11-25",
+            "url": "https://www.docomo.ne.jp/iphone/",
+            "note": "機種変更・個別割引なし。残価を除いた23回分。利用料免除条件あり。",
+            "month": 23,
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/"
+          }
+        },
+        "au": {
+          "change": {
+            "buy": 295900,
+            "ret": 148000,
+            "fee": 22000,
+            "date": "掲載 2026-10-01（閲覧 11-25）",
+            "url": "https://www.au.com/pr/apple-link/otoku_iphone_18promax/",
+            "note": "回線契約が必要。利用料免除はau買替特典の条件を満たす場合のみ。ポイント・残高還元なし。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 295900,
+            "ret": 126000,
+            "fee": 22000,
+            "date": "掲載 2026-10-01（閲覧 11-25）",
+            "url": "https://www.au.com/pr/apple-link/otoku_iphone_18promax/",
+            "note": "回線契約が必要。利用料免除はau買替特典の条件を満たす場合のみ。ポイント・残高還元なし。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "ソフトバンク": {
+          "change": {
+            "buy": 295920,
+            "ret": 162720,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 295920,
+            "ret": 85920,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 295920,
+            "ret": 85920,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {
+          "change": {
+            "buy": 288900,
+            "ret": 144456,
+            "fee": 3300,
+            "date": "閲覧 2026-11-25",
+            "url": "https://network.mobile.rakuten.co.jp/product/iphone/iphone-18-pro-max/",
+            "note": "製品のみ購入・機種変更の通常価格。ポイント還元なし。楽天カード48回払い・25カ月目返却。",
+            "month": 25,
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          }
+        }
+      }
+    },
+    "18promax-512": {
+      "name": "iPhone 18 Pro Max / 512GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 274800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
+            "note": "SIMフリー・下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {
+          "change": {
+            "buy": 339840,
+            "ret": 180720,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 339840,
+            "ret": 103920,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 339840,
+            "ret": 103920,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {
+          "change": {
+            "buy": 330700,
+            "ret": null,
+            "fee": null,
+            "date": "価格比較表掲載値（閲覧 2026-11-25）",
+            "url": "https://network.mobile.rakuten.co.jp/product/iphone/fee/?l-id=product_iphone_iphone_fee",
+            "note": "製品のみ購入・機種変更の通常価格。ポイント還元なし。返却までの支払額は未確認。",
+            "month": null,
+            "feeurl": null
+          }
+        }
+      }
+    },
+    "air-256": {
+      "name": "iPhone Air / 256GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 189800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-air",
+            "note": "SIMフリー・下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {
+          "change": {
+            "buy": 201300,
+            "ret": 60060,
+            "fee": 22000,
+            "date": "端末価格 2026-11-24／利用料 閲覧 11-25",
+            "url": "https://www.docomo.ne.jp/iphone/",
+            "note": "機種変更・個別割引なし。残価を除いた23回分。利用料免除条件あり。",
+            "month": 23,
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/"
+          }
+        },
+        "au": {},
+        "ソフトバンク": {
+          "change": {
+            "buy": 229680,
+            "ret": 137760,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 229680,
+            "ret": 44760,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 229680,
+            "ret": 64560,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {
+          "change": {
+            "buy": 185900,
+            "ret": 92952,
+            "fee": 3300,
+            "date": "閲覧 2026-11-25",
+            "url": "https://network.mobile.rakuten.co.jp/product/iphone/iphone-air/",
+            "note": "製品のみ購入・機種変更の通常価格。ポイント還元なし。楽天カード48回払い・25カ月目返却。",
+            "month": 25,
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          }
+        }
+      }
+    },
+    "air-512": {
+      "name": "iPhone Air / 512GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 224800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-air",
+            "note": "SIMフリー・下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {
+          "change": {
+            "buy": 275760,
+            "ret": 162000,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "mnp": {
+            "buy": 275760,
+            "ret": 51840,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          },
+          "new": {
+            "buy": 275760,
+            "ret": 100320,
+            "fee": 22000,
+            "date": "2026-11-20（利用料 10-20）",
+            "url": "https://www.softbank.jp/iphone/price-comparison/",
+            "note": "直営店48回払いの例。キャンペーン割引なし。買替え応援割適用時のみ利用料を0円に変更。",
+            "month": 25,
+            "feeurl": null
+          }
+        },
+        "楽天モバイル": {}
+      }
+    },
+    "duo-256": {
+      "name": "iPhone Duo / 256GB",
+      "offers": {
+        "Apple": {
+          "all": {
+            "buy": 364800,
+            "ret": null,
+            "fee": null,
+            "date": "閲覧 2026-11-25",
+            "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-duo",
+            "note": "SIMフリー・下取りなし。",
+            "month": null,
+            "feeurl": null
+          }
+        },
+        "ドコモ": {
+          "change": {
+            "buy": 436370,
+            "ret": 239690,
+            "fee": 22000,
+            "date": "端末価格 2026-11-24／利用料 閲覧 11-25",
+            "url": "https://www.docomo.ne.jp/iphone/",
+            "note": "機種変更・個別割引なし。残価を除いた23回分。利用料免除条件あり。",
+            "month": 23,
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/"
+          }
+        },
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    }
+  },
+  "sources": {
+    "Apple": "https://www.apple.com/jp/shop/buy-iphone",
+    "ドコモ": "https://www.docomo.ne.jp/iphone/",
+    "au": "https://www.au.com/iphone/",
+    "ソフトバンク": "https://www.softbank.jp/iphone/price-comparison/",
+    "楽天モバイル": "https://network.mobile.rakuten.co.jp/product/iphone/"
+  }
+}
