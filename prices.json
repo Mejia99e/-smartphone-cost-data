@@ -103,6 +103,16 @@
             "note": "機種変更・通常48回払いの例。楽天カードが必要。25カ月目返却、ポイント還元なし。",
             "month": 25,
             "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          },
+          "mnp": {
+            "buy": 176800,
+            "ret": 23976,
+            "fee": 3300,
+            "month": 25,
+            "date": "公式検索掲載確認 2026-12-01（11月掲載）",
+            "url": "https://network.mobile.rakuten.co.jp/product/?l-id=footer_product",
+            "note": "MNP・対象回線同時申込の特価、999円×24回。キャンペーンの適用条件を要確認。楽天カード48回払い・25カ月目返却。返却時手数料3,300円。端末状態等の条件あり。ポイント還元・下取りは含めない。",
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
           }
         }
       }
@@ -219,7 +229,38 @@
             "feeurl": null
           }
         },
-        "楽天モバイル": {}
+        "楽天モバイル": {
+          "mnp": {
+            "buy": 133400,
+            "ret": 24,
+            "fee": 3300,
+            "month": 25,
+            "date": "公式検索掲載確認 2026-12-01（11月掲載）",
+            "url": "https://network.mobile.rakuten.co.jp/campaign/iphone-discount/?l-id=product_ranking_campaign_iphone-discount",
+            "note": "MNPと対象プラン同時申込の特価、1円×24回。1人1点・申込時3回線以上解約は対象外。楽天カード48回払い・25カ月目返却。返却時手数料3,300円。端末状態等の条件あり。ポイント還元・下取りは含めない。",
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          },
+          "new": {
+            "buy": 133400,
+            "ret": 66696,
+            "fee": 3300,
+            "month": 25,
+            "date": "公式検索掲載確認 2026-12-01（11月掲載）",
+            "url": "https://network.mobile.rakuten.co.jp/service/replacement-program/?l-id=product_iphone_iphone-duo_service_replacement-program",
+            "note": "新規電話番号の通常48回払い、2,779円×24回。楽天カード48回払い・25カ月目返却。返却時手数料3,300円。端末状態等の条件あり。ポイント還元・下取りは含めない。",
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          },
+          "change": {
+            "buy": 133400,
+            "ret": 66696,
+            "fee": 3300,
+            "month": 25,
+            "date": "公式検索掲載確認 2026-12-01（11月掲載）",
+            "url": "https://network.mobile.rakuten.co.jp/service/replacement-program/?l-id=product_iphone_iphone-duo_service_replacement-program",
+            "note": "製品のみ購入の通常48回払い例、2,779円×24回。既存回線で端末のみ購入する場合の参考。楽天カード48回払い・25カ月目返却。返却時手数料3,300円。端末状態等の条件あり。ポイント還元・下取りは含めない。",
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          }
+        }
       }
     },
     "17e-512": {
@@ -271,7 +312,28 @@
             "feeurl": null
           }
         },
-        "楽天モバイル": {}
+        "楽天モバイル": {
+          "mnp": {
+            "buy": 155600,
+            "ret": 33360,
+            "fee": 3300,
+            "month": 25,
+            "date": "公式検索掲載確認 2026-12-01",
+            "url": "https://network.mobile.rakuten.co.jp/campaign/iphone-discount/?l-id=product_ranking_campaign_iphone-discount",
+            "note": "対象プラン同時申込の特価、1,390円×24回。1人1点・申込時3回線以上解約は対象外。楽天カード48回払い・25カ月目返却。返却時手数料3,300円。端末状態等の条件あり。ポイント還元・下取りは含めない。",
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          },
+          "new": {
+            "buy": 155600,
+            "ret": 33360,
+            "fee": 3300,
+            "month": 25,
+            "date": "公式検索掲載確認 2026-12-01",
+            "url": "https://network.mobile.rakuten.co.jp/campaign/iphone-discount/?l-id=product_ranking_campaign_iphone-discount",
+            "note": "対象プラン同時申込の特価、1,390円×24回。1人1点・申込時3回線以上解約は対象外。楽天カード48回払い・25カ月目返却。返却時手数料3,300円。端末状態等の条件あり。ポイント還元・下取りは含めない。",
+            "feeurl": "https://network.mobile.rakuten.co.jp/service/replacement-program/"
+          }
+        }
       }
     },
     "18pro-256": {
@@ -321,6 +383,16 @@
             "note": "回線契約が必要。利用料免除はau買替特典の条件を満たす場合のみ。ポイント・残高還元なし。オンラインショップお得割44,000円適用例。",
             "month": 25,
             "feeurl": null
+          },
+          "new": {
+            "buy": 268800,
+            "ret": 66900,
+            "fee": 22000,
+            "month": 25,
+            "date": "公式掲載 2026-10-01（検索確認 2026-12-01）",
+            "url": "https://www.au.com/pr/apple-link/otoku/?16mnp=&model=",
+            "note": "新規回線契約・スマホトクするプログラム＋、25カ月目回収。特典利用料免除はau買替特典の条件を満たす場合のみ。ポイント・残高還元なし。",
+            "feeurl": "https://www.au.com/mobile/tokusuru-program-plus/"
           }
         },
         "ソフトバンク": {
