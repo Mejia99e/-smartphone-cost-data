@@ -1029,6 +1029,90 @@
         "ソフトバンク": {},
         "楽天モバイル": {}
       }
+    },
+    "galaxy-s26-256": {
+      "name": "Galaxy S26 / 256GB",
+      "offers": {
+        "Samsung公式": {
+          "all": {
+            "buy": 155800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式検索掲載確認 2026-12-02",
+            "url": "https://www.samsung.com/jp/smartphones/galaxy-s26/buy/?modelCode=SM-S942QLBESJP",
+            "note": "スカイブルー256GBの公式検索掲載価格。ポイント・下取り・追加保証を反映しない。色・在庫・購入時価格は公式確認。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "galaxy-a57-128": {
+      "name": "Galaxy A57 5G / 128GB",
+      "offers": {
+        "Samsung公式": {
+          "all": {
+            "buy": 79800,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式検索掲載確認 2026-12-02",
+            "url": "https://www.samsung.com/jp/smartphones/galaxy-a57-5g/buy/?modelCode=SM-A576QLBASJP",
+            "note": "アイシーブルー128GBの公式検索掲載価格。ポイント・下取り・追加保証を反映しない。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "xperia-1-viii-256": {
+      "name": "Xperia 1 VIII / 256GB",
+      "offers": {
+        "ソニーストア": {
+          "all": {
+            "buy": 235400,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式検索掲載確認 2026-12-02",
+            "url": "https://pur.store.sony.jp/xperia/products/xperia1m8/xperia1m8_purchase/?rmd=4",
+            "note": "RAM12GB/ROM256GBの公式掲載一括価格。キャッシュバック・買取増額・提携カード割引は未反映。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
+    },
+    "xperia-10-viii-128": {
+      "name": "Xperia 10 VIII / 128GB",
+      "offers": {
+        "ソニーストア": {
+          "all": {
+            "buy": 99000,
+            "ret": null,
+            "fee": null,
+            "month": null,
+            "date": "公式検索掲載確認 2026-12-02",
+            "url": "https://www.sony.jp/xperia/products/xperia10m8/?s_pid=jp_xperia_xperia10m8_toppage_recommendation",
+            "note": "公式掲載一括価格。RAM8GB/ROM128GB（公式仕様 https://www.sony.jp/xperia/products/xperia10m8/spec.html）。メーカー残価設定は未登録。",
+            "feeurl": null
+          }
+        },
+        "ドコモ": {},
+        "au": {},
+        "ソフトバンク": {},
+        "楽天モバイル": {}
+      }
     }
   },
   "sources": {
@@ -1037,6 +1121,8 @@
     "au": "https://www.au.com/iphone/",
     "ソフトバンク": "https://www.softbank.jp/iphone/price-comparison/",
     "楽天モバイル": "https://network.mobile.rakuten.co.jp/product/iphone/",
-    "Google Store": "https://store.google.com/jp/"
+    "Google Store": "https://store.google.com/jp/",
+    "Samsung公式": "https://www.samsung.com/jp/smartphones/",
+    "ソニーストア": "https://www.sony.jp/xperia/store/products/xperia-simfree/index.html"
   }
 }
