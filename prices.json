@@ -856,7 +856,18 @@
             "feeurl": null
           }
         },
-        "ドコモ": {},
+        "ドコモ": {
+          "change": {
+            "buy": 152680,
+            "ret": 90640,
+            "fee": 22000,
+            "month": 23,
+            "date": "公式検索掲載確認 2026-12-02",
+            "url": "https://www.docomo.ne.jp/product/android_smartphone.html?icid=CRP_PRD_to_CRP_PRD_smart_phone",
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/",
+            "note": "機種変更の通常掲載参考額（割引・ポイント・下取り未反映）。23カ月目返却までの端末支払額は販売価格から機種変更用残価を引いた値。利用料22,000円、同時買替えによる利用料免除は反映しない。キャリア版の仕様・購入時価格・適用条件を公式で確認。検索掲載確認であり、最終決済額ではない。"
+          }
+        },
         "au": {},
         "ソフトバンク": {},
         "楽天モバイル": {}
@@ -1066,7 +1077,18 @@
             "feeurl": null
           }
         },
-        "ドコモ": {},
+        "ドコモ": {
+          "change": {
+            "buy": 95480,
+            "ret": 53240,
+            "fee": 22000,
+            "month": 23,
+            "date": "掲載 2026-11-17（検索確認 2026-12-02）",
+            "url": "https://www.docomo.ne.jp/product/sc54g/?dynaviid=case0012.dynavi&icid=CRP_PRD_sc55f_footernavigation_to_CRP_PRD_sc54g",
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/",
+            "note": "機種変更の通常掲載参考額（割引・ポイント・下取り未反映）。23カ月目返却までの端末支払額は販売価格から機種変更用残価を引いた値。利用料22,000円、同時買替えによる利用料免除は反映しない。キャリア版の仕様・購入時価格・適用条件を公式で確認。検索掲載確認であり、最終決済額ではない。"
+          }
+        },
         "au": {},
         "ソフトバンク": {},
         "楽天モバイル": {}
@@ -1108,7 +1130,18 @@
             "feeurl": null
           }
         },
-        "ドコモ": {},
+        "ドコモ": {
+          "change": {
+            "buy": 106040,
+            "ret": 74360,
+            "fee": 22000,
+            "month": 23,
+            "date": "公式検索掲載確認 2026-12-02",
+            "url": "https://onlineshop.docomo.ne.jp/products/mobile/details/004Ng?icid=PRO_mo_SO52G_from_PRO_android_xperia",
+            "feeurl": "https://www.docomo.ne.jp/campaign_event/kaedoki_program/",
+            "note": "機種変更の通常掲載参考額（割引・ポイント・下取り未反映）。23カ月目返却までの端末支払額は販売価格から機種変更用残価を引いた値。利用料22,000円、同時買替えによる利用料免除は反映しない。キャリア版の仕様・購入時価格・適用条件を公式で確認。検索掲載確認であり、最終決済額ではない。"
+          }
+        },
         "au": {},
         "ソフトバンク": {},
         "楽天モバイル": {}
